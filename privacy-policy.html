@@ -24,6 +24,7 @@
 <h3>Information you give us or sign in with</h3>
 <ul>
 <li><strong>Sign-in with Google or Facebook.</strong> When you sign in, the provider shares with us your provider account ID, your name, your email address (and whether the provider has verified it), and your profile picture. We never see your Google or Facebook password.</li>
+<li><strong>Sign-in with your mobile number.</strong> You type your number, and Google Firebase Authentication texts you a one-time code to confirm it. Our server receives Firebase's confirmation, which includes your number. It stores only the account ID that Firebase gives you, not the number. You then choose the name your friends see.</li>
 <li><strong>Profile details.</strong> Your display name and the city you live in, which you set when you create your account.</li>
 </ul>
 
@@ -38,7 +39,7 @@
 <ul>
 <li>We do not collect your precise location. We only use the city you pick.</li>
 <li>The app does not use the Android advertising ID and contains no advertising.</li>
-<li>Apart from the Google and Facebook sign-in components, the app contains no third-party analytics, advertising or crash-reporting software.</li>
+<li>Apart from the Google, Facebook and Firebase sign-in components, the app contains no third-party analytics, advertising or crash-reporting software.</li>
 </ul>
 
 <h2>2. How we use your information</h2>
@@ -56,6 +57,7 @@
 <ul>
 <li><strong>Other Catch U users.</strong> Your display name, profile picture, and city are visible to your friends. Meetings you create or join are visible to the people invited to them.</li>
 <li><strong>Google and Facebook (Meta).</strong> When you sign in, we send the sign-in token you received back to the provider to verify it. Their handling of your data is governed by their own policies.</li>
+<li><strong>Google Firebase.</strong> If you sign in with your mobile number, Firebase Authentication receives your number, your device's user agent and its IP address. It uses them to send and check the code, keep your Firebase account and prevent abuse. Firebase may also check that the request comes from the real Catch U app, with Google Play Integrity, or ask you to complete a reCAPTCHA check. Google processes this data on our behalf, under the Firebase Data Processing and Security Terms.</li>
 <li><strong>Hosting and infrastructure providers.</strong> We use a third-party cloud or server hosting provider to run our servers and database. They process data only on our instructions. We will update this policy if the hosting provider or location changes in a way that matters to you.</li>
 <li><strong>Legal reasons.</strong> We may disclose information if required by law or to protect the rights, safety and security of our users or the service.</li>
 <li><strong>Business transfers.</strong> If Catch U is sold or merged, your information may transfer to the new owner, who must honour this policy.</li>
@@ -67,6 +69,7 @@
 <li><strong>Account data</strong> (profile, friends, meetings): until you delete your account.</li>
 <li><strong>Refresh tokens:</strong> until they expire or you sign out; expired or used tokens are deleted 30 days after they expire.</li>
 <li><strong>Backups:</strong> removed within 30 days after deletion.</li>
+<li><strong>Your mobile number in Firebase:</strong> until you delete your account. We then delete your Firebase account within 30 days, and Google removes it from its live and backup systems within 180 days. Firebase keeps IP addresses for a few weeks.</li>
 </ul>
 <p>When you delete your account we delete or anonymise your personal information, except what we must keep by law. Meetings you organised may be deleted, or kept in a form that no longer identifies you.</p>
 
@@ -86,7 +89,7 @@
 <p>Catch U is not directed to children under 14. We do not knowingly collect information from them. If you believe a child has given us information, contact us and we will delete it.</p>
 
 <h2>8. International transfers</h2>
-<p>Our servers may be located in India or in another country, depending on where our hosting provider operates. If you use Catch U from another country, your information may be transferred to and processed there. Where required, we use appropriate safeguards for such transfers.</p>
+<p>Our servers may be located in India or in another country, depending on where our hosting provider operates. If you use Catch U from another country, your information may be transferred to and processed there. Firebase Authentication, which we use for sign-in with a mobile number, runs only in data centres in the United States. Where required, we use appropriate safeguards for such transfers.</p>
 
 <h2>9. Changes to this policy</h2>
 <p>We may update this policy. We will post the new version here with a new "Last updated" date and, for significant changes, tell you in the app or by email.</p>
